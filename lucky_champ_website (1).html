@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lucky Champ — stylish photo frames, anime art, car prints, gaming and aesthetic wall decor.">
+<title>Lucky Champ | Photo Frames & Wall Art</title>
+<style>
+:root{--gold:#d9b15d;--black:#090909;--panel:#151515;--muted:#bcbcbc}
+*{box-sizing:border-box}body{margin:0;background:var(--black);color:#f7f4ee;font-family:Arial,Helvetica,sans-serif}
+header{position:sticky;top:0;z-index:20;background:#080808ed;border-bottom:1px solid #292929;display:flex;align-items:center;justify-content:space-between;padding:16px 6%}
+.logo{font-weight:900;letter-spacing:1.5px;color:var(--gold);font-size:1.3rem}nav{display:flex;gap:20px}nav a{color:#eee;text-decoration:none;font-size:.9rem}nav a:hover{color:var(--gold)}
+.hero{padding:90px 8%;min-height:68vh;display:flex;align-items:center;background:radial-gradient(ellipse at 80% 40%,#493715 0%,#1b160d 27%,#090909 68%)}
+.hero-content{max-width:700px}.tag{color:var(--gold);letter-spacing:3px;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.8rem,8vw,5.6rem);line-height:1;margin:18px 0}h1 span{color:var(--gold)}
+.hero p{max-width:540px;line-height:1.7;color:var(--muted);font-size:1.1rem}
+.btn{display:inline-block;background:var(--gold);color:#101010;font-weight:bold;text-decoration:none;padding:14px 22px;border-radius:5px;margin-top:15px}
+section{padding:65px 6%}.heading{text-align:center;margin:0 0 32px}.heading h2{font-size:2rem;margin:0 0 10px}.heading p{color:var(--muted);margin:0}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.cat{border:1px solid #3a3325;border-radius:10px;padding:27px 12px;text-align:center;background:linear-gradient(145deg,#211b11,#121212)}.cat .emoji{font-size:2.2rem}.cat h3{margin:12px 0 0}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{background:var(--panel);border:1px solid #292929;border-radius:12px;overflow:hidden}
+.product img{width:100%;height:240px;object-fit:cover;display:block;background:#211b11}
+.no-photo{height:240px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#282015,#111);font-size:3.5rem;color:#a48a50}
+.info{padding:18px}.info h3{margin:0 0 8px}.info p{color:var(--muted);font-size:.9rem;line-height:1.5}.price{color:var(--gold);font-size:1.1rem;font-weight:bold}.order{display:inline-block;color:var(--gold);border:1px solid var(--gold);border-radius:4px;text-decoration:none;padding:10px 14px;margin-top:12px}
+.about{background:#111;text-align:center}.about p{max-width:700px;margin:15px auto;color:var(--muted);line-height:1.8}.contact{text-align:center}.contact p{color:var(--muted)}
+footer{border-top:1px solid #292929;padding:25px 6%;text-align:center;color:#888;font-size:.85rem}
+@media(max-width:760px){header{padding:14px 4%;flex-wrap:wrap;gap:12px}nav{gap:12px}nav a{font-size:.8rem}.hero{padding:65px 7%;min-height:58vh}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:1fr}.product img,.no-photo{height:260px}}
+</style>
+</head>
+<body>
+<header><div class="logo">LUCKY CHAMP</div><nav><a href="#home">Home</a><a href="#frames">Frames</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section class="hero" id="home"><div class="hero-content"><div class="tag">Your walls. Your world.</div><h1>Make your space<br><span>legendary.</span></h1><p>Discover photo frames and wall art inspired by anime, supercars, gaming and aesthetic designs. Give your favourite vibes a place on your wall.</p><a class="btn" href="#frames">Explore Frames</a></div></section>
+<section><div class="heading"><h2>Choose Your Vibe</h2><p>Find art that feels like you.</p></div><div class="categories"><div class="cat"><div class="emoji">🎌</div><h3>Anime</h3></div><div class="cat"><div class="emoji">🏎️</div><h3>Cars</h3></div><div class="cat"><div class="emoji">🎮</div><h3>Gaming</h3></div><div class="cat"><div class="emoji">🌌</div><h3>Aesthetic</h3></div></div></section>
+<section id="frames"><div class="heading"><h2>Featured Frames</h2><p>Our sample collection — add your own product photos and prices here.</p></div><div class="products">
+<article class="product"><div class="no-photo">🖼️</div><div class="info"><h3>Anime Art Frame</h3><p>Bring your favourite anime-inspired art to your room.</p><div class="price">₹ Add price</div><a class="order wa" href="#">Order on WhatsApp</a></div></article>
+<article class="product"><div class="no-photo">🏁</div><div class="info"><h3>Supercar Frame</h3><p>Bold automotive wall art for car enthusiasts.</p><div class="price">₹ Add price</div><a class="order wa" href="#">Order on WhatsApp</a></div></article>
+<article class="product"><div class="no-photo">✨</div><div class="info"><h3>Aesthetic Wall Print</h3><p>Minimal and stylish art for your personal space.</p><div class="price">₹ Add price</div><a class="order wa" href="#">Order on WhatsApp</a></div></article>
+</div></section>
+<section class="about" id="about"><div class="heading"><h2>About Lucky Champ</h2></div><p>Lucky Champ is a photo-frame and wall-art brand for people who love personal style. From anime and cars to gaming and aesthetic designs, we help you make your space feel like your own.</p></section>
+<section class="contact" id="contact"><div class="heading"><h2>Ready to Order?</h2><p>Message Lucky Champ to ask about products, pricing and custom designs.</p></div><a class="btn wa" href="#">Chat on WhatsApp</a><p>Email: add-your-email@example.com</p></section>
+</main><footer>© 2026 Lucky Champ. Photo Frames & Wall Art.</footer>
+<script>
+/* Add your WhatsApp number below: country code + number, digits only (example format 919876543210) */
+const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+document.querySelectorAll(".wa").forEach(link=>{
+  link.href = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent("Hi Lucky Champ! I want to know more about your photo frames.");
+  link.target="_blank"; link.rel="noopener";
+});
+</script>
+</body></html>
